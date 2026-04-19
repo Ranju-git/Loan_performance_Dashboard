@@ -7,7 +7,7 @@ Built a dashboard to analyze loan performance, identify risky customers, and tra
 •	KPI Reporting 
 
 # Dataset
-•	40K records (mention if simulated) 
+•	40K records 
 •	Fields: Loan Amount, Interest Rate, Status, etc. 
 
 # Key KPIs
@@ -16,7 +16,8 @@ Built a dashboard to analyze loan performance, identify risky customers, and tra
 •	Year-wise Trends 
 •	Good vs Bad Loans 
 # Dashboard Preview
-<img width="846" height="409" alt="image" src="https://github.com/user-attachments/assets/00103f1e-5467-4dc0-b022-7bddcb511bd1" />
+<img width="789" height="408" alt="image" src="https://github.com/user-attachments/assets/1577e220-76a5-4f14-9903-e1ddee69ff4d" />
+
 
 The Loan Performance Dashboard provides a comprehensive overview of loan distribution, borrower behavior, and repayment trends. It is designed to help stakeholders quickly assess key performance indicators and identify patterns affecting loan performance.
 
